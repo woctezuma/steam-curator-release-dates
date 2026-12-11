@@ -1,5 +1,5 @@
-from datetime import datetime
+from datetime import datetime, timezone
 
 
-def to_formatted_date(timestamp):
-    return datetime.utcfromtimestamp(timestamp).strftime("%B %d, %Y")
+def to_formatted_date(timestamp: int) -> str:
+    return datetime.fromtimestamp(timestamp, tz=timezone.utc).strftime("%B %d, %Y")
