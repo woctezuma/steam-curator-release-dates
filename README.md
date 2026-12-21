@@ -1,5 +1,5 @@
-> [!Note]
-> The API endpoint [`/broadcast/ajaxgetbatchappcapsuleinfo`][api-endpoint] was deactivated on May 4, 2023.
+> [!WARNING]
+> The API endpoint [`/broadcast/ajaxgetbatchappcapsuleinfo`][api-endpoint] was deactivated on May 4, 2023 and now returns HTTP 404. The script can no longer fetch release dates: running `python query_curator_apps.py --force-update` logs an error and exports empty data. Only previously generated JSON and Markdown files remain usable.
 
 # Steam Curator's Release Dates
 
